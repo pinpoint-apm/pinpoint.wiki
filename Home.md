@@ -1,6 +1,6 @@
 ### 2015 Roadmap
 
-* add realtime monitoring (statistics, Queue info)
+* add realtime monitoring (statistics, ActiveThread info)
 * enhance admin (alert, agent management, etc)
 * support end-to-end tracing 
 * enhance UX
