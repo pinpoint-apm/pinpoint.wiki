@@ -8,5 +8,8 @@
 * open api to support third party app
 * extend supported libs
 
+### [FAQ](https://github.com/naver/pinpoint/wiki/FAQ)
+
 ### Simple Video clip
 * We are making.
+
