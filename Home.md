@@ -10,5 +10,5 @@
 
 ### [FAQ](https://github.com/naver/pinpoint/wiki/FAQ)
 
-### [Simple Video clip] (http://youtu.be/0Z6n-Fr4B_c)
+### Simple Video clip 
 
