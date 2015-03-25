@@ -12,3 +12,6 @@
 
 ### Simple Video clip 
 
+### Resources (KOREAN)
+* [소개 및 설치 가이드 (prompt blog)](http://dev2.prompt.co.kr/33)
+* [Pinpoint 사용 경험 (barney blog)] (http://www.barney.pe.kr/blog/category/development/page/2/)
