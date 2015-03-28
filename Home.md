@@ -21,4 +21,4 @@
 * [설치 가이드 동영상 강좌 2 (okjsp 대표 허광남님)] (https://www.youtube.com/watch?v=fliKPGHGXK4)
 
 ### Resources (ENGLISH)
-* Anyone who wants to add document resources can edit
+* Anyone who wants to share document resources can edit
