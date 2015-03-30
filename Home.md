@@ -22,3 +22,4 @@
 
 ### Resources (ENGLISH)
 * Anyone who wants to share document resources can edit
+* [Technical Overview of Pinpoint] (https://github.com/naver/pinpoint/wiki/Technical-Overview-Of-Pinpoint)
