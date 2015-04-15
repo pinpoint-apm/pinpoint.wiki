@@ -5,7 +5,7 @@ This article introduces Pinpoint; it describes what motivates us to start it up,
 
 ## Motivation to Get Started & Pinpoint Characteristics
 
-Compared to nowadays, the number of Internet users is less in the past and the architecture of Internet services are less complex. Web services are generally configured using a 2-tier (web server and database) or 3-tier (web server, application server, and database) architecture. However, supporting a large number of concurrent connections is required and functionalities and services should be organically integrated as the Internet has grown, resulting in much more complex combinations of software stack. That is, n-tier architecture more than 3 tiers has become more widespread today. A service-oriented architecture (SOA) or the [microservices](http://en.wikipedia.org/wiki/Microservices) architecture is now a reality.
+Compared to nowadays, the number of Internet users was relatively small and the architecture of Internet services was less complex. Web services were generally configured using a 2-tier (web server and database) or 3-tier (web server, application server, and database) architecture. However, today, supporting a large number of concurrent connections is required and functionalities and services should be organically integrated as the Internet has grown, resulting in much more complex combinations of software stack. That is, n-tier architecture more than 3 tiers has become more widespread. A service-oriented architecture (SOA) or the [microservices](http://en.wikipedia.org/wiki/Microservices) architecture is now a reality.
 
 The system's complexity has consequently increased. The more complex it is, the more difficult you solve problems such as system failure or performance issues. It is not that hard to find a solution in such a 3-tier architecture. You are required to analyze only 3 components such as web server, application server, and database and a number of servers are small. While, if a problem occurs in an n-tier architecture, a large number of components and servers should be investigated. Another problem is that it is difficult to see the big picture only with an analysis of individual components; a low visibility issue is raised. The higher the degree of system complexity is, the longer it takes time to find out the reasons. Even worse, there increase situations in which we may not even find them out. 
 
@@ -32,7 +32,7 @@ The core of a distributed tracing system is to identify relationships between me
  
 Figure 1. Message relationship in a distributed system
 
-The problem is that there is no way to identify relationships between messages. For example, we cannot recognize relationships between N messages sent from Node 1 and N' messages received in Node 2. In other words, when a X-th message is sent from Node 1, the X-th message cannot be identified among N' messages received in Node 2. An attempt was made to trace messages at TCP or operating system level. However, implication complexity was high with low performance because it should be implemented separately for each protocol. In addition, it was difficult to accurately trace messages.
+The problem is that there is no way to identify relationships between messages. For example, we cannot recognize relationships between N messages sent from Node 1 and N' messages received in Node 2. In other words, when a X-th message is sent from Node 1, the X-th message cannot be identified among N' messages received in Node 2. An attempt was made to trace messages at TCP or operating system level. However, implementation complexity was high with low performance because it should be implemented separately for each protocol. In addition, it was difficult to accurately trace messages.
 
 However, a simple solution to resolve such issues has been implemented in Google's Dapper. The solution is to add application-level tags that can be a link between messages when sending a message. For example, it includes tag information for a message in the HTTP header at an HTTP request and traces the message using this tag.
 
@@ -103,7 +103,7 @@ Table 1 Advantages and disadvantage of each method
 
 Bytecode instrumentation is a technique in which levels of difficulty and risks are high. However, using this technique has many benefits, considering development resources and difficulty levels.
 
-Although it requires a number amount of development resources, it requires few resources in developing services. For example, the following shows the costs between an automatic method which uses bytecode instrumentation and a manual method which uses libraries (in this context, costs are random numbers assumed for clarity). 
+Although it requires a large number of development resources, it requires few resources in developing services. For example, the following shows the costs between an automatic method which uses bytecode instrumentation and a manual method which uses libraries (in this context, costs are random numbers assumed for clarity). 
 
 *	Automatic method: Total of 100
   - Cost of Pinpoint development: 100
@@ -189,7 +189,7 @@ To solve such a problem, we adopted a strategy to create a constant table in a r
 
 ### Handling of Samples for Bulk Requests 
 
-The requests to our online portal services are huge. A single service handles more than 20 billion requests a day. It is easy to trace such requests; the way is that adding network infrastructure and servers as much as the number of request to be traced and expanding servers to collect data. However, it is not a cost-effective way to handle such situations; it just wastes your money and resources.
+The requests to our online portal services are huge. A single service handles more than 20 billion requests a day. It is easy to trace such requests; the way is that adding network infrastructure and servers as much as the number of request to be traced and expanding servers to collect data. However, it is not a cost-effective way to handle such situations; it just wastes money and resources.
 
 In Pinpoint, you can collect sampling data without tracing every request. In a development environment where request is small, every data is collected; while in a product environment where request is large, data with small rate as much as 1~5% is collected, which is enough for checking the status of entire applications. With sampling, you can minimize network overhead in applications and reduce costs of infrastructure such as networks and servers.
 
@@ -275,4 +275,4 @@ We still have a large amount of work to be done to improve Pinpoint. Despite of 
 
 > Written by Woonduk Kang
 
-> In 2011, I wrote about myself like this – As a developer, I would like to make a software program that users are willing to pay, like those of Microsoft or Oracle. As Pinpoint was launched as an open-source project, it seems that my dreams somewhat come true. For now, my desire is to make Pinpoint more valuable and attractive to users.
+> In 2011, I wrote about myself like this—As a developer, I would like to make a software program that users are willing to pay for, like those of Microsoft or Oracle. As Pinpoint was launched as an open-source project, it seems that my dreams somewhat come true. For now, my desire is to make Pinpoint more valuable and attractive to users.
