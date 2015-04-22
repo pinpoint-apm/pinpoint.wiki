@@ -19,6 +19,7 @@
 * [Pinpoint 사용 경험 (barney blog)] (http://www.barney.pe.kr/blog/category/development/page/2/)
 * [설치 가이드 동영상 강좌 1 (okjsp 대표 허광남님)] (https://www.youtube.com/watch?v=hrvKaEaDEGs)
 * [설치 가이드 동영상 강좌 2 (okjsp 대표 허광남님)] (https://www.youtube.com/watch?v=fliKPGHGXK4)
+* [AWS Ubuntu 14.04 설치 가이드 (lky1001 blog)] (http://lky1001.tistory.com/132)
 
 ### Resources (ENGLISH)
 * Anyone who wants to share document resources can edit
