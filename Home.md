@@ -28,3 +28,5 @@
 
 ### Sites using Pinpoint
 * XLGAMES
+* NAVER (www.naver.com)
+* NHN Entertainment
