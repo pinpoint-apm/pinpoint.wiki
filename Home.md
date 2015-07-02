@@ -27,4 +27,4 @@
 * [Using Pinpoint with Docker] (http://yous.be/2015/05/05/using-pinpoint-with-docker/) ([@yous] (https://github.com/yous))
 
 ### Sites using Pinpoint
-
+* XLGAMES
