@@ -31,3 +31,4 @@
 * XLGAMES
 * NAVER (www.naver.com)
 * NHN Entertainment
+* Coupang (www.coupang.com)
