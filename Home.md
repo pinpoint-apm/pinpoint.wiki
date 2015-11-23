@@ -10,8 +10,8 @@
 
 ### [FAQ](https://github.com/naver/pinpoint/wiki/FAQ)
 
-### Simple Video clip 
-* https://youtu.be/U4EwnB34Dus (Introduction Pinpoint v1.5.0)
+### Video clips
+* [Introduction to Pinpoint](https://youtu.be/U4EwnB34Dus) (v1.5.0)
 
 ### Resources (KOREAN)
 * 유용한 자료를 작성하셨다면 공유부탁드립니다!!!
