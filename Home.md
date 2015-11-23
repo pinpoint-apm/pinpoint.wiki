@@ -11,6 +11,7 @@
 ### [FAQ](https://github.com/naver/pinpoint/wiki/FAQ)
 
 ### Simple Video clip 
+* https://youtu.be/U4EwnB34Dus
 
 ### Resources (KOREAN)
 * 유용한 자료를 작성하셨다면 공유부탁드립니다!!!
