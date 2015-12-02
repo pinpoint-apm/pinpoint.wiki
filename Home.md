@@ -33,3 +33,4 @@
 * NAVER (www.naver.com)
 * NHN Entertainment
 * Coupang (www.coupang.com)
+* ... there may be so many companies
