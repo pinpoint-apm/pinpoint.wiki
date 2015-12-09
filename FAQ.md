@@ -5,3 +5,6 @@ Click on a server node, which will populate the scatter chart on the right. This
 
 **2. Building is failing after the new release. Help!**  
 Please remember to run the command `mvn clean verify -Dmaven.test.skip=true` if you've used a previous version before.
+
+**3. How to set java runtime option when using atlassian OSGi**  
+-Datlassian.org.osgi.framework.bootdelegation=sun.,com.sun.,com.navercorp.*,org.apache.xerces.*
