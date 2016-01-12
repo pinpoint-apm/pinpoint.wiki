@@ -46,13 +46,13 @@ Pinpoint is modelled on the tracing technique of Google's Dapper but has been mo
 
 In Pinpoint, the core of a data structure consists of Spans, Traces, and TraceIds.
 *	Span: The basic unit of RPC (remote procedure call) tracing; it indicates work processed when an RPC arrives and contains trace data. To ensure the code-level visibility, a Span has children labeled SpanEvent as a data structure. Each Span contains a TraceId.
-*	Trace: A collection of Spans; it consists of associated RPCs (Spans). A single Span has the same TransactionId. A Trace is sorted as a hierarchical tree structure through SpanIds and ParentSpanIds.
-*	TraceId: A collections of keys consisting of TransactionIds, SpanIds, and ParentSpanIds. A TransactionId indicates a message ID and a SpanId and a ParentSpainId represent a parent-child relationship between RPCs. 
-  - TransactionId (TxId): The ID of a message that sent/received across distributed systems; it must be globally unique across the entire group of servers.
+*	Trace: A collection of Spans; it consists of associated RPCs (Spans). Spans in the same trace share the same TransactionId. A Trace is sorted as a hierarchical tree structure through SpanIds and ParentSpanIds.
+*	TraceId: A collections of keys consisting of TransactionId, SpanId, and ParentSpanId. The TransactionId indicates the message ID, and both the SpanId and the ParentSpanId represent the parent-child relationship of RPCs. 
+  - TransactionId (TxId): The ID of the message sent/received across distributed systems from a single transaction; it must be globally unique across the entire group of servers.
   - SpanId: The ID of a job processed when receiving RPC messages; it is generated when a RPC arrives at a node.
-  - ParentSpanId (pSpanId): The SpanId of a parent making RPCs.
+  - ParentSpanId (pSpanId): The SpanId of the parent span which generated the RPC. If a node is the starting point of a transaction, there will not be a parent span - for these cases, we use a value of -1 to denote that the span is the root span of a transaction.
   
-> Term Differences between Google's Dapper and NAVER's Pinpoint
+> Differences in terms between Google's Dapper and NAVER's Pinpoint
 
 > The term "TransactionId" in Pinpoint has the same meaning as the term "TraceId" in Google's Dapper and the term "TraceId" in Pinpoint refers to a collection of keys.
 
