@@ -45,7 +45,7 @@ Pinpoint is modelled on the tracing technique of Google's Dapper but has been mo
 ### Data Structure in Pinpoint
 
 In Pinpoint, the core of a data structure consists of Spans, Traces, and TraceIds.
-*	Span: The basic unit of RPC (remote procedure call) tracing; it indicates work processed when an RPC arrives and contains trace data. To ensure the code-level visibility, a Span has children labeled SpanEvent as a data structure. A Span contains TraceIds.
+*	Span: The basic unit of RPC (remote procedure call) tracing; it indicates work processed when an RPC arrives and contains trace data. To ensure the code-level visibility, a Span has children labeled SpanEvent as a data structure. Each Span contains a TraceId.
 *	Trace: A collection of Spans; it consists of associated RPCs (Spans). A single Span has the same TransactionId. A Trace is sorted as a hierarchical tree structure through SpanIds and ParentSpanIds.
 *	TraceId: A collections of keys consisting of TransactionIds, SpanIds, and ParentSpanIds. A TransactionId indicates a message ID and a SpanId and a ParentSpainId represent a parent-child relationship between RPCs. 
   - TransactionId (TxId): The ID of a message that sent/received across distributed systems; it must be globally unique across the entire group of servers.
