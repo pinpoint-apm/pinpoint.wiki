@@ -29,7 +29,7 @@
 * [Notes on Jetty Plugin for Pinpoint] (https://github.com/cijung/Docs/blob/master/JettyPluginNotes.md) ([@cijung] (https://github.com/cijung))
 
 ### Sites using Pinpoint
-* XLGAMES
+* XLGAMES (http://www.xlgames.com)
 * NAVER (www.naver.com)
 * NHN Entertainment 
 * Coupang (www.coupang.com)
