@@ -31,7 +31,8 @@
 ### Sites using Pinpoint
 * XLGAMES
 * NAVER (www.naver.com)
-* NHN Entertainment
+* NHN Entertainment 
 * Coupang (www.coupang.com)
-* SKPlanet 
+* SKPlanet(www.skplatnet.com)
+* Pikicast (www.pikicast.com)
 * ... there may be so many companies
