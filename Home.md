@@ -4,6 +4,7 @@ Basically we will continue the roadmap from last year.
 * enhance realtime monitoring (scatter chart, response summary, Load, TPS chart)
 * enhance performance (agent/collector/web)
 * add statistics ( per url or endpoint)
+* enhance UX (detecting problems and finding the root cause by easy and simple way) 
 * extend supported libs (need more contributions)
 * open api to support third party app (Plugin APIs/Guides)
 * support end-to-end tracing (maybe start 4Q/2016)
