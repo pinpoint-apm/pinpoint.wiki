@@ -1,7 +1,9 @@
 
 ### 2016 Roadmap
 Basically we will continue the roadmap from last year.
-* enhance realtime monitoring (scatter chart, response summary, Load, TPS chart)
+* enhance realtime monitoring 
+  - real time : scatter chart, response summary, load, TPS chart
+  - near real time : server map
 * enhance performance (agent/collector/web)
 * add statistics ( per url or endpoint)
 * enhance UX (detecting problems and finding the root cause by easy and simple way) 
