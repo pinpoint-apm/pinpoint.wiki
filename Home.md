@@ -1,12 +1,12 @@
 
-### 2015 Roadmap
-
-* add realtime monitoring (statistics, ActiveThread info)
-* enhance admin (alert, agent management, etc)
-* support end-to-end tracing 
-* enhance UX
-* open api to support third party app
-* extend supported libs
+### 2016 Roadmap
+Basically we will continue the roadmap from last year.
+* enhance realtime monitoring (scatter chart, response summary, Load, TPS chart)
+* enhance performance (agent/collector/web)
+* add statistics ( per url or endpoint)
+* extend supported libs (need more contributions)
+* open api to support third party app (Plugin APIs/Guides)
+* support end-to-end tracing (maybe start 4Q/2016)
 
 ### [FAQ](https://github.com/naver/pinpoint/wiki/FAQ)
 
