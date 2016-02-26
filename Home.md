@@ -31,6 +31,9 @@ Basically we will continue with the roadmap from last year.
 * [Using Pinpoint with Docker] (http://yous.be/2015/05/05/using-pinpoint-with-docker/) ([@yous] (https://github.com/yous))
 * [Notes on Jetty Plugin for Pinpoint] (https://github.com/cijung/Docs/blob/master/JettyPluginNotes.md) ([@cijung] (https://github.com/cijung))
 
+### Resources (中文)
+* [Pinpoint学习笔记] (http://skyao.github.io/leaning-pinpoint/)：中文资料收集整理和更重要的-翻译！
+
 ### Sites using Pinpoint
 * XLGAMES (http://www.xlgames.com)
 * NAVER (www.naver.com)
