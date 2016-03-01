@@ -67,7 +67,7 @@ A TransactionId (TxId) represents that three different RPCs are associated with 
 
 Pinpoint can find associated n Spans using a TransactionId and can sort the n Spans as a hierarchical tree structure using a SpanId and a ParentSpanId.
 
-A SpanId and a ParentSpanId are 64-bit long integers. Conflict might arise because the number is generated arbitrarily, but this is unlikely to happen, considering the value can range from 9223372036854775808 to 9223372036854775807. If there is a conflict between keys, Pinpoint as well as Google's Dapper lets developers know what happens, instead of resolving the conflict. 
+A SpanId and a ParentSpanId are 64-bit long integers. Conflict might arise because the number is generated arbitrarily, but this is unlikely to happen, considering the value can range from -9223372036854775808 to 9223372036854775807. If there is a conflict between keys, Pinpoint as well as Google's Dapper lets developers know what happens, instead of resolving the conflict. 
 
 A TransactionId consists of AgentIds, JVM (Java virtual machine) startup time, and SequenceNumbers.
 
