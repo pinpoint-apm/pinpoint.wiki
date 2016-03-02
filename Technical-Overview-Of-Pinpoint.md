@@ -3,6 +3,8 @@ Pinpoint is a platform that analyzes large-scale distributed systems and provide
 
 This article introduces Pinpoint; it describes what motivates us to start it up, which technologies are used, and how the Pinpoint agent can be optimized.
 
+> 本文的中文翻译版本 [请见这里](http://skyao.github.io/leaning-pinpoint/design/technical_overview.html)
+
 ## Motivation to Get Started & Pinpoint Characteristics
 
 Compared to nowadays, the number of Internet users was relatively small and the architecture of Internet services was less complex. Web services were generally configured using a 2-tier (web server and database) or 3-tier (web server, application server, and database) architecture. However, today, supporting a large number of concurrent connections is required and functionalities and services should be organically integrated as the Internet has grown, resulting in much more complex combinations of software stack. That is, n-tier architecture more than 3 tiers has become more widespread. A service-oriented architecture (SOA) or the [microservices](http://en.wikipedia.org/wiki/Microservices) architecture is now a reality.
