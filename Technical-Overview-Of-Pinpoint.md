@@ -136,11 +136,11 @@ As with bytecode instrumentation, we don't have to worry about exposing the trac
  
 The disadvantage of using bytecode instrumentation is that it could affect your applications when a problem occurs in the profiling code of a library or Pinpoint itself. However, you can solve it by enabling or disabling Pinpoint with easy because you don't have to change code.
 
-You can easily enable Pinpoint to your applications by adding the three lines (associated with the configuration of the Pinpoint agent) below into your JVM startup script.
+You can easily enable Pinpoint to your applications by adding the three lines (associated with the configuration of the Pinpoint agent) below into your JVM startup script:
 
-    - javaagent:$AGENT_PATH/pinpoint-bootstrap-$VERSION.jar
-  - Dpinpoint.agentId=<Agent's UniqueId>
-  - Dpinpoint.applicationName=<The name indicating a same service (AgentId collection)>
+    -javaagent:$AGENT_PATH/pinpoint-bootstrap-$VERSION.jar
+    -Dpinpoint.agentId=<Agent's UniqueId>
+    -Dpinpoint.applicationName=<The name indicating a same service (AgentId collection)>
 
 If a problem occurs due to Pinpoint, you just delete the configuration data in the JVM startup script.
 
