@@ -5,7 +5,7 @@ In Pinpoint, a transaction consists of a group of `Spans`. Each `Span` represent
 
 To aid in visualization, let's suppose there's a system like below. The *FrontEnd* server receives requests from users, then sends request to the *BackEnd* server, which queries a DB. Among these nodes, let's assume only the *FrontEnd* and *BackEnd* servers are profiled by the Pinpoint agent.
 
-![Trace](https://media.oss.navercorp.com/download/user/1036/files/86a69c28-ec49-11e5-955b-74a372d92b93)
+![trace](https://cloud.githubusercontent.com/assets/8037461/13870778/0073df06-ed22-11e5-97a3-ebe116186947.jpg)
 
 
 When a request arrives at the *FrontEnd* server, Pinpoint agent generates a new transaction id and creates a `Span` with it. To handle the request, the *FrontEnd* server then invokes the *BackEnd* server. At this point, pinpoint agent injects the transaction id (plus a few other values for propagation) into the invocation message. When the *BackEnd* server receives this message, it extracts the transaction id (and the other values) from the message and creates a new `Span` with them. As such, all `Spans` in a single transaction share the same transaction id.
