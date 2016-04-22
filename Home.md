@@ -41,4 +41,5 @@ Basically we will continue with the roadmap from last year.
 * Coupang (www.coupang.com)
 * SKPlanet(www.skplatnet.com)
 * Pikicast (www.pikicast.com)
+* Made-In-China(www.made-in-china.com)
 * ... there may be so many companies
