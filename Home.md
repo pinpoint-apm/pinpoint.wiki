@@ -32,7 +32,7 @@ Basically we will continue with the roadmap from last year.
 * [Notes on Jetty Plugin for Pinpoint] (https://github.com/cijung/Docs/blob/master/JettyPluginNotes.md) ([@cijung] (https://github.com/cijung))
 
 ### Resources (中文)
-* [Pinpoint学习笔记] (http://skyao.github.io/leaning-pinpoint/)：中文资料收集整理和更重要的-翻译！
+* [Pinpoint学习笔记] (http://skyao.gitbooks.io/leaning-pinpoint/)：中文资料收集整理和更重要的-中文翻译！
 
 ### Sites using Pinpoint
 * XLGAMES (http://www.xlgames.com)
