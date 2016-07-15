@@ -60,7 +60,7 @@ category | range
 --- | ---
 Server | 1900 ~ 1999 
 DB client | 2900 ~ 2999 
-Cache client | 8999 ~ 8999 
+Cache client | 8900 ~ 8999 
 RPC client | 9900 ~ 9999 
 Others | 7500 ~ 7999 
 
@@ -213,7 +213,7 @@ HTTP client is an example of _a method invoking a remote node_ (client), and HTT
 1. Pass transaction data as HTTP headers. You can find header names [here](https://github.com/naver/pinpoint/blob/master/bootstrap-core/src/main/java/com/navercorp/pinpoint/bootstrap/context/Header.java)
 2. Client plugin records `IP:PORT` of the server as `destinationId`.
 3. Client plugin passes `destinationId` value to server as `Header.HTTP_HOST` header.
-4. Server plugin recordd `Header.HTTP_HOST` header value as `acceptorHost`.
+4. Server plugin records `Header.HTTP_HOST` header value as `acceptorHost`.
 
 One more thing you have to remember is that all the clients and servers using the same protocol must pass the transaction data in the same way to ensure compatibility. So if you are writing a plugin of some other HTTP client or server, your plugin has to record and pass transaction data as described above.
 
