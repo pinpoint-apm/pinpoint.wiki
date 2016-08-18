@@ -34,6 +34,21 @@ Basically we will continue with the roadmap from last year.
 ### Resources (中文)
 * [Pinpoint学习笔记] (http://skyao.gitbooks.io/leaning-pinpoint/)：中文资料收集整理和更重要的-中文翻译！
 
+### Third party agents/plugins
+These include agents and plugins that are not merged into this repository.  
+Take a look at them if you are interested and would like to help out.
+* Agents
+  * NodeJS agent - https://github.com/peaksnail/pinpoint-node-agent
+* Plugins
+  * Websphere - https://github.com/sjmittal/pinpoint/tree/cpu_monitoring_fix/plugins/websphere
+  * Hystrix - https://github.com/jiaqifeng/pinpoint/tree/dev-hystrix-plugin/plugins/hystrix
+  * Kafka - https://github.com/jiaqifeng/pinpoint/tree/dev-plugin-kafka/plugins/kafka
+  * RabbitMQ - https://github.com/jiaqifeng/pinpoint/tree/dev_plugin_rabbitmq/plugins/rabbitmq
+  * RocketMQ - https://github.com/ruizlake/pinpoint/tree/master/plugins/rocketmq
+
+Please feel free to add to this list if you are working on an agent or a plugin.  
+(Also feel free to remove items from the list if you'd prefer not to make them public)
+
 ### Sites using Pinpoint
 * XLGAMES (http://www.xlgames.com)
 * NAVER (www.naver.com)
