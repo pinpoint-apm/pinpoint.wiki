@@ -3,7 +3,7 @@ Pinpoint is a platform that analyzes large-scale distributed systems and provide
 
 This article introduces Pinpoint; it describes what motivates us to start it up, which technologies are used, and how the Pinpoint agent can be optimized.
 
-> 本文的中文翻译版本 [请见这里](http://skyao.github.io/leaning-pinpoint/design/technical_overview.html)
+> 本文的中文翻译版本 [请见这里](https://github.com/skyao/leaning-pinpoint/blob/master/design/technical_overview.md)
 
 ## Motivation to Get Started & Pinpoint Characteristics
 
