@@ -8,3 +8,10 @@ Please remember to run the command `mvn clean verify -Dmaven.test.skip=true` if 
 
 **3. How to set java runtime option when using atlassian OSGi**  
 `-Datlassian.org.osgi.framework.bootdelegation=sun.,com.sun.,com.navercorp.*,org.apache.xerces.*`
+
+**4. Why do I see UI send requests to http://www.google-analytics.com/collect?**  
+The web module has google analytics attached that tracks the number and the order of button clicks in the server map, transaction list, and the inspector view.  
+This data is used to better understand how users interact with the Web UI which gives us valuable information in improving Pinpoint Web's user experience. To disable this for any reason, set the following option to false in pinpoint-web.properties for your web instance.
+```
+config.sendUsage=false
+```
