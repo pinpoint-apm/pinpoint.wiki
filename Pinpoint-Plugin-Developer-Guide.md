@@ -253,7 +253,7 @@ First, put the PNG files to following directories:
 * web/src/main/webapp/images/icons (25x25)
 * web/src/main/webapp/images/servermap (80x40)
 
-Then, add `ServiceType` name and the image file name to `htIcons` in *web/src/main/webapp/features/serverMap/jquery.ServerMap2.js*.
+Then, add `ServiceType` name and the image file name to `htIcons` in *web/src/main/webapp/components/server-map2/jquery.ServerMap2.js*.
 
 
 
