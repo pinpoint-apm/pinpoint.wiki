@@ -56,6 +56,6 @@ Please feel free to add to this list if you are working on an agent or a plugin.
 * NAVER (www.naver.com)
 * NHN Entertainment 
 * Coupang (www.coupang.com)
-* SKPlanet(www.skplatnet.com)
+* SKPlanet(www.skplanet.com)
 * Pikicast (www.pikicast.com)
 * ... there may be so many companies
