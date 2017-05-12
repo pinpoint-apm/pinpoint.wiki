@@ -28,12 +28,12 @@ Basically we will continue with the roadmap from last year.
 ### Resources (ENGLISH)
 * Anyone who wants to share document resources can edit
 * [Technical Overview of Pinpoint](https://github.com/naver/pinpoint/wiki/Technical-Overview-Of-Pinpoint)
-* [Using Pinpoint with Docker](http://yous.be/2015/05/05/using-pinpoint-with-docker/) ([@yous] (https://github.com/yous))
+* [Using Pinpoint with Docker](http://yous.be/2015/05/05/using-pinpoint-with-docker/) ([@yous](https://github.com/yous))
 * [Another docker deployment using docker-compose.yml](https://github.com/minyk/docker-pinpoint) ([@minyk](https://github.com/minyk))
 * [Notes on Jetty Plugin for Pinpoint](https://github.com/cijung/Docs/blob/master/JettyPluginNotes.md) ([@cijung](https://github.com/cijung))
 
 ### Resources (中文)
-* [Pinpoint学习笔记] (http://skyao.gitbooks.io/leaning-pinpoint/)：中文资料收集整理和更重要的-中文翻译！
+* [Pinpoint学习笔记](http://skyao.gitbooks.io/leaning-pinpoint/)：中文资料收集整理和更重要的-中文翻译！
 * [Pinpoint - 应用性能管理(APM)平台实践之部署篇](https://sconts.com/11)
 
 ### Third party agents/plugins
