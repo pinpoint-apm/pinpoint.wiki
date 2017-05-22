@@ -98,10 +98,10 @@ Advantages and disadvantages of each method are as follows:
 Table 1 Advantages and disadvantage of each method
 
 
-     |Advantage |Disadvantage
+Item     |Advantage |Disadvantage
 ---------|----------|------------
-**Manual Tracing**| - Requires less development resources.<br>- An API can become simpler and consequently the number of bugs can be reduced. |- Developers must modify code.<br>- Tracing level is low.
-**Automatic Tracing**|- Developers are not required to modify code.<br>- More precise data can be collected because of much information in bytecode.|- Would cost 10 times more to adopt an automatic method than to adopt a manual method in developing Pinpoint.<br>- Requires highly competent developers who can instantly recognize the library code to be traced and make decisions on the tracing points.<br>- Can increase the likelihood of a bug occurring because high level development skill like bytecode instrumentation is used.
+**Manual Tracing** | - Requires less development resources.<br>- An API can become simpler and consequently the number of bugs can be reduced. |- Developers must modify code.<br>- Tracing level is low.
+**Automatic Tracing** |- Developers are not required to modify code.<br>- More precise data can be collected because of much information in bytecode.|- Would cost 10 times more to adopt an automatic method than to adopt a manual method in developing Pinpoint.<br>- Requires highly competent developers who can instantly recognize the library code to be traced and make decisions on the tracing points.<br>- Can increase the likelihood of a bug occurring because high level development skill like bytecode instrumentation is used.
 
 Bytecode instrumentation is a technique in which levels of difficulty and risks are high. However, using this technique has many benefits, considering development resources and difficulty levels.
 
