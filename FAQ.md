@@ -6,6 +6,12 @@ Click on a server node, which will populate the scatter chart on the right. This
 #### How do I change agent's log level?
 You can change the log level by modifying the agent's *log4j.xml* located in *PINPOINT_AGENT/lib* directory.
 
+#### Request count in the Scatter chart is different from the ones in Response Summary chart. Why is this?
+The scatter chart data have 1 second granularity, so the request count here can be differentiated in 1 second interval.
+The server map, response summary, and load chart data on the other hand, are stored in 1 minute granularity (the collector aggregates these in memory and flushes them every minute due to performance reasons).
+
+So for example, if the data is queried for 10:00:30 to 10:05:30, the scatter chart will show the request count between 10:00:30 and 10:05:30, whereas the server map, response summary, and load chart will show the request count between 10:00:00 and 10:05:59.
+
 #### How do I delete application name and/or agent id from hbase?
 Application names and agent ids, once registered, stays in hbase until their TTL expires (default 1 year).
 You may however delete them proactively using [admin APIs](../blob/master/web/src/main/java/com/navercorp/pinpoint/web/controller/AdminController.java) once they are no longer used.
