@@ -19,6 +19,11 @@ You may however delete them proactively using [admin APIs](../blob/master/web/sr
 * Remove agent id - `/admin/removeAgentId.pinpoint?applicationName=$APPLICATION_NAME&agentId=$AGENT_ID&password=$PASSWORD`
 Note that the value for the password parameter is what you defined `admin.password` property in *pinpoint-web.properties*. Leaving this blank will allow you to call admin APIs without the password parameter.
 
+#### My custom jar application is not being traced. Help!
+Pinpoint agent needs an entry point to start off a new trace for a transaction. This is usually done by various WAS plugins (such as Tomcat, Jetty, etc) in which a new trace is started when they receive a rpc request.
+For custom jar applications, you will need to set this manually as the agent will not have any knowledge of when and where to start a new trace.
+You can set this by configuring `profiler.entrypoint` in *pinpoint.config* file.
+
 #### Building is failing after the new release. Help!
 Please remember to run the command `mvn clean verify -Dmaven.test.skip=true` if you've used a previous version before.
 
