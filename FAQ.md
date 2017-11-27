@@ -19,6 +19,13 @@ You may however delete them proactively using [admin APIs](../blob/master/web/sr
 * Remove agent id - `/admin/removeAgentId.pinpoint?applicationName=$APPLICATION_NAME&agentId=$AGENT_ID&password=$PASSWORD`
 Note that the value for the password parameter is what you defined `admin.password` property in *pinpoint-web.properties*. Leaving this blank will allow you to call admin APIs without the password parameter.
 
+#### Hbase is taking up too much space, which data should I delete first?
+Hbase is very scalable so you can always add more region servers if you're running out of space. Shortening the TTL values, especially for **AgentStatV2** and **TraceV2**, can also help (though you might have to wait for a major compaction before space is reclaimed).
+
+However, if you **must** make space asap, data in **AgentStatV2** and **TraceV2** tables are probably the safest to delete. You will lose agent stat data (inspector view) and call stack data (transaction view), but deleting these will not break anything.
+
+Note that deleting ***MetaData** tables will result in **-METADATA-NOT-FOUND* being displayed in the call stack and the only way to "fix" this is to restart all the agents, so it is generally a good idea to leave these tables alone.
+
 #### My custom jar application is not being traced. Help!
 Pinpoint agent needs an entry point to start off a new trace for a transaction. This is usually done by various WAS plugins (such as Tomcat, Jetty, etc) in which a new trace is started when they receive a rpc request.
 For custom jar applications, you will need to set this manually as the agent will not have any knowledge of when and where to start a new trace.
