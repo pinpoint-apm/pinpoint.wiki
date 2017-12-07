@@ -199,12 +199,15 @@ Also, the `ServiceType` must be of DB client or Cache client category. Note that
 
 #### 2.4 Asynchronous task
 
-Asynchronous task means a task that runs on a thread other than the thread initiating the task. If you want to trace asynchronous tasks, you must create interceptors for two methods, i) one that initiates the task, and ii) the other that actually handles the task. 
+Trace objects are bound to the thread that first created them via **ThreadLocal** and whenever the execution crosses a thread boundary, trace objects are *lost* to the new thread. Therefore, in order to trace tasks across thread boundaries, you must take care of passing the current trace context over to the new thread. This is done by injecting an **AsyncContext** into an object shared by both the invocation thread and the execution thread.  
+The invocation thread creates an **AsyncContext** from the current trace, and injects it into an object that will be passed over to the execution thread. The execution thread then retrieves the **AsyncContext** from the object, creates a new trace out of it and binds it to it's own **ThreadLocal**.  
+You must therefore create interceptors for two methods : i) one that initiates the task (invocation thread), and ii) the other that actually handles the task (execution thread). 
 
-The initiating method's interceptor has to issue an `AsyncTraceId` and pass it to the handling method. How to pass this value depends on the target library. In worst cases, you will not be able to pass it at all.
+The initiating method's interceptor has to issue an **AsyncContext** and pass it to the handling method. How to pass this value depends on the target library. In worst cases, you may not be able to pass it at all.
 
-The handling method must then continue the trace using the propagated `AsyncTraceId`. You do not need to manually handle the propagation - simply extending `SpanAsyncEventSimpleAroundInterceptor` to write the handling method's interceptor is enough. But in order to initiate the propagation, you have to inject a field using `AsyncTraceIdAccessor` to the class with the handling method, and set the `AsyncTraceId` of the task into the field before the handling method is invoked.
+The handling method's interceptor must then continue the trace using the propagated **AsyncContext** and bind it to it's own thread. However, it is very strongly recommended that you simply extend the **AsyncContextSpanEventSimpleAroundInterceptor** so that you do not have to handle this manually.
 
+Keep in mind that since the shared object must be able have **AsyncContext** injected into it, you have to add a field using `AsyncContextAccessor` during it's class transformation.
 You can find an example for tracing asynchronous tasks [here](https://github.com/naver/pinpoint-plugin-sample/tree/master/plugin/src/main/java/com/navercorp/pinpoint/plugin/sample/_12_Asynchronous_Trace).
 
 #### 2.5 Case Study: HTTP
