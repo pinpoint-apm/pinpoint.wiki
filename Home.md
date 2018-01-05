@@ -38,6 +38,9 @@
 
 ### [FAQ](https://github.com/naver/pinpoint/wiki/FAQ)
 
+### Twitter
+* https://twitter.com/Pinpoint_APM
+
 ### Video clips
 * [Introduction to Pinpoint](https://youtu.be/U4EwnB34Dus) (v1.5.0)
 
