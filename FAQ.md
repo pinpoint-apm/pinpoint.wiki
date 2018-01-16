@@ -11,7 +11,7 @@ The Scatter Chart data have a second granularity, so the requests counted here c
 On the other hand, the Server Map, Response Summary, and Load Chart data are stored in a minute granularity (the collector aggregates these in memory and flushes them every minute due to performance reasons).
 For example, if the data is queried from 10:00:30 to 10:05:30, the Scatter Chart will show the requests counted between 10:00:30 and 10:05:30, whereas the server map, response summary, and load chart will show the requests counted between 10:00:00 and 10:05:59.
 
-#### How do I delete application name and/or agent id from HBase?
+### How do I delete application name and/or agent id from HBase?
 Application names and agent ids, once registered, stay in HBase until their TTL expires (default 1year).
 You may however delete them proactively using [admin APIs](../blob/master/web/src/main/java/com/navercorp/pinpoint/web/controller/AdminController.java) once they are no longer used.
 * Remove application name - `/admin/removeApplicationName.pinpoint?applicationName=$APPLICATION_NAME&password=$PASSWORD`
@@ -25,7 +25,7 @@ However, if you **must** make space asap, data in **AgentStatV2** and **TraceV2*
 
 Note that deleting ***MetaData** tables will result in **-METADATA-NOT-FOUND* being displayed in the call stack and the only way to "fix" this is to restart all the agents, so it is generally a good idea to leave these tables alone.
 
-#### My custom jar application is not being traced. Help!
+### My custom jar application is not being traced. Help!
 Pinpoint Agent need an entry point to start off a new trace for a transaction. This is usually done by various WAS plugins (such as Tomcat, Jetty, etc) in which a new trace is started when they receive an RPC request.
 For custom jar applications, you need to set this manually as the Agent does not have knowledge of when and where to start a trace.
 You can set this by configuring `profiler.entrypoint` in *pinpoint.config* file.
