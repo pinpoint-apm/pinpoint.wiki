@@ -71,9 +71,7 @@ Take a look at them if you are interested and would like to help out.
   * NodeJS agent - https://github.com/peaksnail/pinpoint-node-agent
 * Plugins
   * Websphere - https://github.com/sjmittal/pinpoint/tree/cpu_monitoring_fix/plugins/websphere
-  * Hystrix - https://github.com/jiaqifeng/pinpoint/tree/dev-hystrix-plugin/plugins/hystrix
   * Kafka - https://github.com/jiaqifeng/pinpoint/tree/dev-plugin-kafka/plugins/kafka
-  * RabbitMQ - https://github.com/jiaqifeng/pinpoint/tree/dev_plugin_rabbitmq/plugins/rabbitmq
   * RocketMQ - https://github.com/ruizlake/pinpoint/tree/master/plugins/rocketmq
 
 Please feel free to add to this list if you are working on an agent or a plugin.  
