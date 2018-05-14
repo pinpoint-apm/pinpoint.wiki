@@ -107,7 +107,7 @@ You may also pass `AnnotationKeyMatcher` with the `ServiceType` (`TraceMetadata.
 `ProfilerPlugin` works in following steps:
 
 1. Pinpoint agent is started when the JVM starts.
-2. Pinpoint agent loads all plugins present int the plugin directory.
+2. Pinpoint agent loads all plugins present in the plugin directory.
 3. Pinpoint agent invokes `ProfilerPlugin.setup(ProfilerPluginSetupContext)` for each loaded plugins.
 4. In the `setup` method, the plugin defines the classes that should be transformed, and registers a `TransformerCallback` for them.
 5. Target application starts.
