@@ -1,6 +1,6 @@
 [Official Homepage](https://naver.github.io/pinpoint) is open It'll be great to contact us if you want to add your site, then we will be glad to add to the homepage. 
 
-### [FAQ](https://github.com/naver/pinpoint/wiki/FAQ)
+### [FAQ](https://naver.github.io/pinpoint/faq.html)
 
 ### Twitter
 * https://twitter.com/Pinpoint_APM
