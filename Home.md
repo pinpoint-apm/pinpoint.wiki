@@ -49,4 +49,5 @@ Please feel free to add to this list if you are working on an agent or a plugin.
 * Coupang (www.coupang.com)
 * SKPlanet(www.skplanet.com)
 * Pikicast (www.pikicast.com)
+* Yanolja (www.yanolja.com)
 * ... there may be so many companies
