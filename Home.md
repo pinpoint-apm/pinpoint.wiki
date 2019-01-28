@@ -1,4 +1,4 @@
-[Official Homepage](https://naver.github.io/pinpoint) is open It'll be great to contact us if you want to add your site, then we will be glad to add to the homepage. 
+[Official Homepage](https://naver.github.io/pinpoint) is open.
 
 ### [FAQ](https://naver.github.io/pinpoint/faq.html)
 
@@ -50,4 +50,6 @@ Please feel free to add to this list if you are working on an agent or a plugin.
 * SKPlanet(www.skplanet.com)
 * Pikicast (www.pikicast.com)
 * Yanolja (www.yanolja.com)
-* ... there may be so many companies
+* and much more...
+
+If you want to add your site to the [Official Homepage](https://naver.github.io/pinpoint/pinpointinaction.html) , don't hesitate to [contact us](roy.kim@navercorp.com) and we will be glad to add to the list. 
