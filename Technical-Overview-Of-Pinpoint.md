@@ -30,7 +30,7 @@ Pinpoint traces distributed requests in a single transaction, modeled after Goog
 
 The purpose of a distributed tracing system is to identify relationships between Node 1 and Node 2 in a distributed system when a message is sent from Node 1 to Node 2 (Figure 1).
 
-![Figure 1. Message relationship in a distributed system](https://github.com/naver/pinpoint/blob/master/doc/img/td_figure1.png)
+![Figure 1. Message relationship in a distributed system](https://github.com/naver/pinpoint/blob/master/doc/images/td_figure1.png)
  
 Figure 1. Message relationship in a distributed system
 
@@ -61,7 +61,7 @@ In Pinpoint, the core of data structure consists of Spans, Traces, and TraceIds.
 ### How TraceId Works
 The figure below illustrates the behavior of a TraceId in which RPCs were made 3 times within 4 nodes.
 
-![Figure 2. Example of a TraceId behavior](https://github.com/naver/pinpoint/blob/master/doc/img/td_figure2.png)
+![Figure 2. Example of a TraceId behavior](https://github.com/naver/pinpoint/blob/master/doc/images/td_figure2.png)
 
 Figure 2. Example of a TraceId behavior
 
@@ -151,7 +151,7 @@ If any problem occurs due to Pinpoint, you can just delete the configuration dat
 
 Since bytecode instrumentation technique has to deal with Java bytecode, it tends to increase the risk of development while it decreases productivity. In addition, developers are prone to make mistakes. In Pinpoint, we improved productivity and accessibility by abstraction with the interceptor. Pinpoint injects necessary codes to track distributed transactions and performance information by intervening application code at class loading time. This increases performance since tracking codes are directly injected into the application code.
 
-![Figure 3. Behavior of bytecode instrumentation](https://github.com/naver/pinpoint/blob/master/doc/img/td_figure3.png) 
+![Figure 3. Behavior of bytecode instrumentation](https://github.com/naver/pinpoint/blob/master/doc/images/td_figure3.png) 
 
 Figure 3. Basic principle of bytecode instrumentation
 
@@ -173,7 +173,7 @@ If you convert a long integer into a fixed-length string, the data size will be 
 
 > For more information on the variable-length encoding, see "[Base 128 Varints](https://developers.google.com/protocol-buffers/docs/encoding#varints)" in Google Developers.
 
- ![Figure 4. Comparison between fixed-length encoding and variable-length encoding](https://github.com/naver/pinpoint/blob/master/doc/img/td_figure4.png)
+ ![Figure 4. Comparison between fixed-length encoding and variable-length encoding](https://github.com/naver/pinpoint/blob/master/doc/images/td_figure4.png)
  
  Figure 4. Comparison between fixed-length encoding and variable-length encoding
 
@@ -217,7 +217,7 @@ Here is an example of how to get data from your application so that you can comp
   
 Figure 5 shows what you can see when you install Pinpoint in TomcatA and TomcatB. You can see the trace data of an individual node as a single transaction, which represents the flow of distributed transaction tracing. 
 
-![Figure 5. Example 1: Pinpoint applied](https://github.com/naver/pinpoint/blob/master/doc/img/td_figure5.png) 
+![Figure 5. Example 1: Pinpoint applied](https://github.com/naver/pinpoint/blob/master/doc/images/td_figure5.png) 
 
 Figure 5. Example of Pinpoint in action
 
@@ -251,7 +251,7 @@ The following describes what Pinpoint does for each method.
 
 5. Records data from Spring MVC controllers and completes the request. 
 
-  ![Figure 6. Example 2: Pinpoint applied ](https://github.com/naver/pinpoint/blob/master/doc/img/td_figure6.png)
+  ![Figure 6. Example 2: Pinpoint applied ](https://github.com/naver/pinpoint/blob/master/doc/images/td_figure6.png)
    
 6. Pinpoint Agent sends trace data to Pinpoint Collector to store it in HBase when the request from TomcatB is completed.
 
