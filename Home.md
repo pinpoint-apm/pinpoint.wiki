@@ -43,7 +43,7 @@ Please feel free to add to this list if you are working on an agent or a plugin.
 ### Sites using Pinpoint
 * XLGAMES (http://www.xlgames.com)
 * NAVER (www.naver.com)
-* NHN Entertainment 
+* NHN 
 * Coupang (www.coupang.com)
 * SKPlanet(www.skplanet.com)
 * Pikicast (www.pikicast.com)
