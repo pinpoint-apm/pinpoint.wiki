@@ -1,4 +1,4 @@
-[Official Homepage](https://naver.github.io/pinpoint) is open.
+[Official Homepage](https://pinpoint-apm.github.io/pinpoint) is open.
 
 ### [FAQ](https://naver.github.io/pinpoint/faq.html)
 
