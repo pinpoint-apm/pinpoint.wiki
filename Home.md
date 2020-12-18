@@ -30,8 +30,6 @@
 ### Third party agents/plugins
 These include agents and plugins that are not merged into this repository.  
 Take a look at them if you are interested and would like to help out.
-* Agents
-  * NodeJS agent - https://github.com/peaksnail/pinpoint-node-agent
 * Plugins
   * Websphere - https://github.com/sjmittal/pinpoint/tree/cpu_monitoring_fix/plugins/websphere
   * Kafka - https://github.com/jiaqifeng/pinpoint/tree/dev-plugin-kafka/plugins/kafka
