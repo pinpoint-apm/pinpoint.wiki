@@ -1,4 +1,4 @@
-[Official Homepage](https://pinpoint-apm.github.io/pinpoint)
+[Official Homepage](https://pinpoint-apm.gitbook.io/pinpoint)
 
 ### [FAQ](https://pinpoint-apm.github.io/pinpoint/faq.html)
 
