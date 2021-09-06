@@ -1,6 +1,6 @@
 [Official Homepage](https://pinpoint-apm.gitbook.io/pinpoint)
 
-### [FAQ](https://pinpoint-apm.github.io/pinpoint/faq.html)
+### [FAQ](https://pinpoint-apm.gitbook.io/pinpoint/faq)
 
 ### Twitter
 * https://twitter.com/Pinpoint_APM
