@@ -48,4 +48,4 @@ Please feel free to add to this list if you are working on an agent or a plugin.
 * Yanolja (www.yanolja.com)
 * and much more...
 
-If you want to add your site to the [Official Homepage](https://pinpoint-apm.github.io/pinpoint/pinpointinaction.html) , don't hesitate to [contact us](roy.kim@navercorp.com) and we will be glad to add to the list. 
+If you want to add your site to the [Official Homepage](https://pinpoint-apm.gitbook.io/pinpoint/powered-by) , don't hesitate to [contact us](roy.kim@navercorp.com) and we will be glad to add to the list. 
