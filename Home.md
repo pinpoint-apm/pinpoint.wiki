@@ -10,7 +10,7 @@
 
 ### Resources (KOREAN)
 * 유용한 자료를 작성하셨다면 공유부탁드립니다!!!
-* [Pinpoint 개발자가 작성한 Pinpoint 기술문서 (helloworld.naver.com)](http://helloworld.naver.com/helloworld/1194202)
+* [Pinpoint 개발자가 작성한 Pinpoint 기술문서 (helloworld.naver.com)](https://d2.naver.com/helloworld/1194202)
 * [설치 가이드 동영상 강좌 1 (okjsp 대표 허광남님)](https://www.youtube.com/watch?v=hrvKaEaDEGs)
 * [설치 가이드 동영상 강좌 2 (okjsp 대표 허광남님)](https://www.youtube.com/watch?v=fliKPGHGXK4)
 * [AWS Ubuntu 14.04 설치 가이드 (lky1001 blog)](http://lky1001.tistory.com/132)
