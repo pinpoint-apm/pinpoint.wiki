@@ -145,7 +145,7 @@ You can easily enable Pinpoint for your applications by adding the three lines (
     -Dpinpoint.agentId=<Agent's UniqueId>
     -Dpinpoint.applicationName=<The name indicating a same service (AgentId collection)>
 
-If any problem occurs due to Pinpoint, you can just delete the configuration data in the JVM startup script.
+If any problem occurs due to Pinpoint, you can just delete the configuration added as above or append "-Dpinpoint.disable=true" or export "DISABLE_PINPOINT=true" to set environment variable in the JVM startup script.
 
 ### How Bytecode Instrumentation Works 
 
