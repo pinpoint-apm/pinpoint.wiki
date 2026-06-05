@@ -117,5 +117,5 @@ Server |  ############                                  |
 | 3 | Spans almost the whole window | Server processing delay | SocketTimeout, Circuit breaker |
 | 4 | Short at front (long tail) | Large response stream | Usually normal; dedicated server if needed |
 
-> Source: DEVIEW 2015 — Pinpoint, *RPC Timeline Pattern* (slides 109–112)
+> Source: DEVIEW 2015 — Pinpoint, *RPC Timeline Pattern* (slides 109–112) </br>
 https://www.slideshare.net/slideshow/164-pinpoint/52739426#109
