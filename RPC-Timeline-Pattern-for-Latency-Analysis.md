@@ -17,7 +17,7 @@ In the timelines below, the horizontal axis is time (left = call start, right = 
         call start                                   call end
 Client |################################################|
 Server |                                   #########    |
-        └──────────── waiting / pre-response ──────────┘
+        └──── waiting / pre-response ─────┘
 ```
 
 **Diagnosis**
@@ -26,7 +26,7 @@ Server |                                   #########    |
 - In the Pinpoint timeline this shows up as a **large gap latency** — the gap between the client call start and the server span.
 - It means time is being consumed *before* the server starts responding. The cause is not necessarily TCP connect alone; it can be backlog waiting, LB queuing, client-side retry, and other points, so check the items below together.
 
-**Checklist**
+**Checklist / Remedies**
 
 - Socket Option : `ConnectTimeout`, `Socket Backlog`
 - WebServer : Apache, Nginx
@@ -68,7 +68,7 @@ Server |                   ##########                   |
         call start                                   call end
 Client |################################################|
 Server |  ############################################  |
-           └──────────── server processing (slow) ──────┘
+          └──────── server processing (slow) ────────┘
 ```
 
 **Diagnosis**
@@ -76,7 +76,7 @@ Server |  ############################################  |
 - The Server bar is nearly the same length as the Client bar, running from start to end.
 - The bottleneck is the **target server's processing time**, not the network or the connection.
 
-**Risk / Remedies**
+**Checklist / Remedies**
 
 - A delay in the target server may **cascade into a full outage on the client side**
 - Set a `Socket Timeout` to avoid waiting indefinitely
@@ -92,7 +92,7 @@ Server |  ############################################  |
         call start                                   call end
 Client |################################################|
 Server |  ############                                  |
-        response  └────── reading stream (large) ──────┘
+          response    └──── reading stream (large) ────┘
 ```
 
 **Diagnosis**
@@ -100,7 +100,7 @@ Server |  ############                                  |
 - The Server bar is **short and at the front**, followed by a long data-reading tail.
 - Commonly seen with large file downloads and similar cases.
 
-**How to judge**
+**Checklist / Remedies**
 
 - This is usually **normal** behavior.
 - If this situation actually causes problems, consider building a **dedicated server** for large transfers.
