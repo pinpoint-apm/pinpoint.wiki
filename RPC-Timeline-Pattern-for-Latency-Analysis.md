@@ -9,7 +9,7 @@ In the timelines below, the horizontal axis is time (left = call start, right = 
 
 ---
 
-## Pattern 1 — A problem establishing the TCP connection
+## Pattern 1 — Connection delay before the server responds
 
 **There are symptoms of connection delay.** Nothing happens for a while right after the call starts, and the server responds only later.
 
@@ -25,6 +25,7 @@ Server |                                   #########    |
 - The Server bar is pushed toward the **right end** of the timeline, with a long waiting window in front.
 - In the Pinpoint timeline this shows up as a **large gap latency** — the gap between the client call start and the server span.
 - It means time is being consumed *before* the server starts responding. The cause is not necessarily TCP connect alone; it can be backlog waiting, LB queuing, client-side retry, and other points, so check the items below together.
+- Check whether other services that call the same target server show the same symptom. If a similar delay appears from other callers as well, the problem is likely in the server itself.
 
 **Checklist / Remedies**
 
@@ -115,8 +116,6 @@ Server |  ############                                  |
 | 2 | Middle (gaps on both sides) | Network round-trip latency | KeepAlive/HTTP2, compression, server location |
 | 3 | Spans almost the whole window | Server processing delay | SocketTimeout, Circuit breaker |
 | 4 | Short at front (long tail) | Large response stream | Usually normal; dedicated server if needed |
-
-
 
 > Source: DEVIEW 2015 — Pinpoint, *RPC Timeline Pattern* (slides 109–112)
 https://www.slideshare.net/slideshow/164-pinpoint/52739426#109
