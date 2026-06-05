@@ -44,7 +44,7 @@ Server |                                   #########    |
         call start                                   call end
 Client |################################################|
 Server |                   ##########                   |
-        └── request send ──┘          └── response recv ──┘
+        └── request send ──┘        └── response recv ──┘
 ```
 
 **Diagnosis**
