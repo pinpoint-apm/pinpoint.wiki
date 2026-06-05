@@ -17,7 +17,7 @@ In the timelines below, the horizontal axis is time (left = call start, right = 
         call start                                   call end
 Client |################################################|
 Server |                                   #########    |
-        └──── waiting / pre-response ─────┘
+        └─────────── large gap ───────────┘
 ```
 
 **Diagnosis**
